@@ -1,0 +1,13 @@
+{
+  "background_color": "#ff7500",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "The Interactive Class Plus",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "theinterclassplus",
+  "start_url": "/",
+  "theme_color": "#ff8a00",
+  "id": "theinterclassplus.com",
+  "description": "A app that can give your classmates Plus nor Minus!"
+}
